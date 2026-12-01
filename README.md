@@ -91,7 +91,7 @@ Passionate about software development, web technologies and IT infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://github.com/TON-PSEUDO/LivreGourmand">
+  <a href="https://github.com/GuyotJean/LivreGourmand">
     <strong>View Project →</strong>
   </a>
 </p>
@@ -110,7 +110,7 @@ Passionate about software development, web technologies and IT infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://github.com/TON-PSEUDO/TON-REPO">
+  <a href="https://github.com/GuyotJean/TON-REPO">
     <strong>View Project →</strong>
   </a>
 </p>
