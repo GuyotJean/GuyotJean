@@ -1,31 +1,31 @@
-## Hello, I'm Jean 👋
-## Développeur Full Stack Junior | Passionné d'informatique
+### Hello, I'm Jean 👋
+### Développeur Full Stack Junior | Passionné d'informatique
 
-### Actuellement diplômé d'un DEC en informatique à l'Institut Grasset, je m'intéresse au développement logiciel, aux technologies web et aux infrastructures informatiques.
+#### Actuellement diplômé d'un DEC en informatique à l'Institut Grasset, je m'intéresse au développement logiciel, aux technologies web et aux infrastructures informatiques.
 
-##🛠️  Technologies & outils
-### JavaScript
-### TypeScript
-### React
-### Node.js
-### Express
-### C#
-### ASP.NET Core
-### PostgreSQL
-### MySQL
-### Git
-### Linux
+###🛠️  Technologies & outils
+#### JavaScript
+#### TypeScript
+#### React
+#### Node.js
+#### Express
+#### C#
+#### ASP.NET Core
+#### PostgreSQL
+#### MySQL
+#### Git
+#### Linux
 
-## 🚀 Projets
-### - LivreGourmand – Application e-commerce développée avec React et Node.js.
-### - Internship Portal – Plateforme de centralisation des offres de stage.
-### - GitHub User Explorer – Application utilisant une API GitHub.
+### 🚀 Projets
+#### - LivreGourmand – Application e-commerce développée avec React et Node.js.
+#### - Internship Portal – Plateforme de centralisation des offres de stage.
+#### - GitHub User Explorer – Application utilisant une API GitHub.
 
-## 🎓 Formation
+### 🎓 Formation
 
-### DEC en informatique – Institut Grasset (2026).
+#### DEC en informatique – Institut Grasset (2026).
 
-## 📫 Me contacter
-### - LinkedIn
-### - Email
-### - GitHub
+### 📫 Me contacter
+#### - LinkedIn
+#### - Email
+#### - GitHub
