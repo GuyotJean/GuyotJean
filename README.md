@@ -4,7 +4,7 @@
 #### Actuellement diplômé d'un DEC en informatique à l'Institut Grasset, je m'intéresse au développement logiciel, aux technologies web et aux infrastructures informatiques.
 
 ###🛠️  Technologies & outils
-#### JavaScript TypeScript React Node.js Express C# ASP.NET Core PostgreSQL MySQL Git Linux
+#### JavaScript - TypeScript - React - Node.js - Express - C# - ASP.NET Core - PostgreSQL - MySQL - Git - Linux
 
 ### 🚀 Projets
 #### - LivreGourmand – Application e-commerce développée avec React et Node.js.
