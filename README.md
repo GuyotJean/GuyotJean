@@ -11,9 +11,6 @@ Passionate about software development, web technologies and IT infrastructure.
 
 <br>
 
-<a href="https://github.com/GuyotJean">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 <a href="https://www.linkedin.com/in/jean-guyot-canada/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -110,7 +107,7 @@ Passionate about software development, web technologies and IT infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://github.com/GuyotJean/TON-REPO">
+  <a href="https://github.com/gestionsfastage/applistage">
     <strong>View Project →</strong>
   </a>
 </p>
@@ -132,7 +129,7 @@ Passionate about software development, web technologies and IT infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://github.com/TON-PSEUDO/TON-REPO">
+  <a href="https://github.com/GuyotJean/GitHub-User-Explorer">
     <strong>View Project →</strong>
   </a>
 </p>
@@ -147,7 +144,7 @@ Passionate about software development, web technologies and IT infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://github.com/TON-PSEUDO?tab=repositories">
+  <a href="https://github.com/GuyotJean?tab=repositories">
     <strong>Explore Repositories →</strong>
   </a>
 </p>
@@ -183,9 +180,9 @@ Passionate about software development, web technologies and IT infrastructure.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TON-PSEUDO&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GuyotJean&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON-PSEUDO&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuyotJean&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
