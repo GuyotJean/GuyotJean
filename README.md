@@ -1,16 +1,11 @@
 
-
 <div align="center">
 
-# 👨‍💻 Jean Guyot
+# Jean Guyot
+### Building, learning & solving problems. 💻
 
-### Curious mind. Technical mindset. Continuous learning.
-
-I like exploring what's behind the screen — 
-whether it's building applications, working with databases,
-or figuring out why something isn't working.
-
-**Code. Troubleshoot. Improve. Repeat.** 🔄
+**From writing code to troubleshooting systems,**
+I enjoy understanding how technology works and turning ideas into practical solutions.
 
 📍 Montreal, Canada 🇨🇦
 
@@ -20,10 +15,11 @@ or figuring out why something isn't working.
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:jean.guyot.pro@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
+
 
 
 ---
