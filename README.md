@@ -3,13 +3,17 @@
 
 # 👨‍💻 Jean Guyot
 
-### Curious mind. Technical mindset. Continuous learning.
+<div align="center">
 
-I like exploring what's behind the screen — 
-whether it's building applications, working with databases,
-or figuring out why something isn't working.
+### Software Development & IT Support
 
-**Code. Troubleshoot. Improve. Repeat.** 🔄
+I enjoy building software, exploring new technologies and solving technical challenges.
+
+From developing web applications and working with databases to troubleshooting systems and supporting users, I'm interested in every layer of technology.
+
+**Building solutions. Solving problems. Making technology work.**
+
+</div>
 
 📍 Montreal, Canada 🇨🇦
 
