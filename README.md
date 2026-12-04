@@ -1,26 +1,31 @@
 
 <div align="center">
 
-# Jean Guyot
-### Building, learning & solving problems. 💻
+# 👨‍💻 Jean Guyot
 
-**From writing code to troubleshooting systems,**
-I enjoy understanding how technology works and turning ideas into practical solutions.
+### Curious mind. Technical mindset. Continuous learning.
+
+I like exploring what's behind the screen — 
+whether it's building applications, working with databases,
+or figuring out why something isn't working.
+
+**Code. Troubleshoot. Improve. Repeat.** 🔄
 
 📍 Montreal, Canada 🇨🇦
 
 <br>
 
-<a href="https://www.linkedin.com/in/jean-guyot-canada/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:jean.guyot.pro@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jean-guyot-canada/">
+    <img src="https://img.shields.io/badge/LinkedIn-My_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:jean.guyot.pro@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get_in_Touch-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 </div>
-
-
 
 ---
 
