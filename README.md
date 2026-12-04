@@ -1,24 +1,30 @@
 
+
 <div align="center">
 
-# 👋 Hi, I'm Jean Guyot
+# 👨‍💻 Jean Guyot
 
-### Junior Full Stack Developer | IT Enthusiast
+### Curious mind. Technical mindset. Continuous learning.
+
+I like exploring what's behind the screen — 
+whether it's building applications, working with databases,
+or figuring out why something isn't working.
+
+**Code. Troubleshoot. Improve. Repeat.** 🔄
 
 📍 Montreal, Canada 🇨🇦
-
-Passionate about software development, web technologies and IT infrastructure.
 
 <br>
 
 <a href="https://www.linkedin.com/in/jean-guyot-canada/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:jean.guyot.pro@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
+
 
 ---
 
